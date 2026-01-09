@@ -1,5 +1,5 @@
 # 💫 About Me:
-Small projects and assignments to strengthen my programming and problem-solving skills.<br>Beginner-friendly projects, hackathons, and open-source repositories where I can learn and contribute.<br>Understanding core concepts, writing cleaner code, and improving project structure.<br>Programming fundamentals, data structures, and web development basics.<br>My learning journey, basic coding concepts, or student projects I’m working on.<br>I enjoy learning new technologies and improving a little every day.
+I’m looking for Small projects and assignments to strengthen my programming and problem-solving skills.<br>I’m interested in participating in hackathons, Beginner-friendly projects, and open-source repositories where I can learn and contribute.<br>Right now, my focus is on Understanding core concepts, writing cleaner code, and improving project structure.<br>I’m building a strong foundation in Programming fundamentals, data structures, and web development basics.<br>I enjoy discussing my learning journey, basic coding concepts, or student projects I’m working on.<br>I enjoy learning new technologies and improving a little every day.
 
 
 ## 🌐 Socials:
@@ -15,7 +15,7 @@ Small projects and assignments to strengthen my programming and problem-solving 
 ---
 [![](https://visitcount.itsvg.in/api?id=Vedant370&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->## Hi there 👋
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 <!--
 **Vedant370/Vedant370** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
